@@ -15,7 +15,7 @@ combinando los mejores clasificadores base.
 
 ## Resultado
 🏆 El mejor clasificador fue **Stacking 6** (estimador final: MLPClassifier), 
-con métrica clave, ej: accuracy/F1 de X%
+con métrica clave (Ej: accuracy/F1 de X%)
 
 ## Tecnologías
 Python, Scikit-learn, XGBoost, NLTK/spaCy adicionales, Pandas

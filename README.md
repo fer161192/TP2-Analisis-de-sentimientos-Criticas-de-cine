@@ -18,7 +18,7 @@ combinando los mejores clasificadores base.
 con [métrica clave, ej: accuracy/F1 de X%]
 
 ## Tecnologías
-Python, Scikit-learn, XGBoost, [NLTK/spaCy si usaste], Pandas
+Python, Scikit-learn, XGBoost, [NLTK/spaCy adicionales], Pandas
 
 ## Informe completo
 Ver [7506R_TP2_GRUPO27_CHP1_REPORTE.pdf](link) para el detalle metodológico completo.
